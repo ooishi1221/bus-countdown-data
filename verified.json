@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "feed_version": "20261230_030915",
-  "content_sha256": "0a3f5451715cfc9a9516aaecdfe984d918d83793c499b2e5603bc115930abe83",
-  "verified_at": 1798595778.740298,
+  "feed_version": "20261231_030813",
+  "content_sha256": "57f86e4cf5bb7101f8f6c3d485539af75acd4b3cdd6fef1b85c6c497c215bf3e",
+  "verified_at": 1798683619.255123,
   "calendar_dates_end": "2027-02-24",
-  "release": "20261230_030915"
+  "release": "20261231_030813"
 }
